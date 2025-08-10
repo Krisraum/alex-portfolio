@@ -1,0 +1,6 @@
+Copilot Summary (Activity 3)
+- I asked for hover ideas for buttons and refined the gradient and shadow values.
+- I requested a simple modal pattern. I received a skeleton and added ARIA, focus trap, and close handlers.
+- I asked for a tooltip approach. I used a CSS-only variant with [data-tooltip] and ::before.
+- I tuned the type scale with clamp() after prompts for a fluid scale across breakpoints.
+- I kept the layout responsive from Activity 2 and checked motion safety with prefers-reduced-motion.

@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Alex Styles — Portfolio</title>
+    <meta name="description" content="Portfolio of Alex Styles — front-end developer and designer.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#content">Skip to content</a>
+
+    <header class="site-header container" role="banner">
+      <h1 class="logo">Alex Styles</h1>
+
+      <button class="nav-toggle" aria-controls="primary-nav" aria-expanded="false" aria-label="Open menu">
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+      </button>
+
+      <nav id="primary-nav" class="site-nav" aria-label="Primary">
+        <a href="#about" data-tooltip="About Alex">About</a>
+        <a href="#portfolio" data-tooltip="Projects">Portfolio</a>
+        <a href="#contact" data-tooltip="Hire Alex">Contact</a>
+      </nav>
+    </header>
+
+    <main id="content">
+      <section id="about" class="section container" aria-labelledby="about-title">
+        <h2 id="about-title">About Me</h2>
+        <p>
+          I’m Alex Styles, a front‑end developer and designer. I ship fast, accessible, and polished web experiences.
+          Core skills: HTML, CSS, JavaScript, and UI design.
+        </p>
+      </section>
+
+      <section id="portfolio" class="section container" aria-labelledby="portfolio-title">
+        <h2 id="portfolio-title">Portfolio</h2>
+        <div class="grid">
+          <!-- Project cards use inline SVG artwork (no placeholders) -->
+          <article class="card" data-project='{"title":"Landing Page Redesign","subtitle":"Marketing site refresh","body":"I rebuilt a landing page with a bold hero, clear value props, and faster load times. I cut CSS by 30% and improved LCP to under 2s.","tags":["UI","Performance","Accessibility"]}'>
+            <button class="card-link" type="button" aria-label="Open details for Landing Page Redesign">
+              <div class="thumb svg-thumb" aria-hidden="true">
+                <svg viewBox="0 0 600 400" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Abstract UI thumbnail">
+                  <defs>
+                    <linearGradient id="g1" x1="0" x2="1" y1="0" y2="1">
+                      <stop offset="0" stop-color="#7c5cff"/>
+                      <stop offset="1" stop-color="#19c1c4"/>
+                    </linearGradient>
+                  </defs>
+                  <rect width="600" height="400" fill="#151923"/>
+                  <rect x="28" y="28" width="544" height="60" rx="10" fill="url(#g1)"/>
+                  <rect x="28" y="108" width="260" height="240" rx="12" fill="#0e121a"/>
+                  <rect x="308" y="108" width="264" height="112" rx="12" fill="#0e121a"/>
+                  <rect x="308" y="236" width="264" height="112" rx="12" fill="#0e121a"/>
+                </svg>
+              </div>
+              <div class="card-body">
+                <h3>Landing Page Redesign</h3>
+                <p>Marketing site refresh</p>
+              </div>
+            </button>
+          </article>
+
+          <article class="card" data-project='{"title":"eCommerce UI","subtitle":"Product grid and checkout","body":"I designed and coded a clean product grid, filters, and a smooth checkout flow. Focus on clarity and trust badges boosted conversion by 12%.","tags":["UI","Frontend","Conversion"]}'>
+            <button class="card-link" type="button" aria-label="Open details for eCommerce UI">
+              <div class="thumb svg-thumb" aria-hidden="true">
+                <svg viewBox="0 0 600 400" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Abstract eCommerce thumbnail">
+                  <defs><linearGradient id="g2" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#19c1c4"/><stop offset="1" stop-color="#7c5cff"/></linearGradient></defs>
+                  <rect width="600" height="400" fill="#151923"/>
+                  <rect x="28" y="28" width="544" height="40" rx="10" fill="url(#g2)"/>
+                  <rect x="28" y="88" width="168" height="140" rx="12" fill="#0e121a"/>
+                  <rect x="212" y="88" width="168" height="140" rx="12" fill="#0e121a"/>
+                  <rect x="396" y="88" width="176" height="140" rx="12" fill="#0e121a"/>
+                  <rect x="28" y="244" width="364" height="120" rx="12" fill="#0e121a"/>
+                  <rect x="404" y="244" width="168" height="120" rx="12" fill="#0e121a"/>
+                </svg>
+              </div>
+              <div class="card-body">
+                <h3>eCommerce UI</h3>
+                <p>Product grid and checkout</p>
+              </div>
+            </button>
+          </article>
+
+          <article class="card" data-project='{"title":"Analytics Dashboard","subtitle":"Components and theming","body":"I built a modular dashboard with cards, charts, and theming support. The layout scales from mobile to wide screens without breaking.","tags":["Components","Theming","Responsive"]}'>
+            <button class="card-link" type="button" aria-label="Open details for Analytics Dashboard">
+              <div class="thumb svg-thumb" aria-hidden="true">
+                <svg viewBox="0 0 600 400" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Abstract dashboard thumbnail">
+                  <rect width="600" height="400" fill="#151923"/>
+                  <rect x="28" y="28" width="544" height="60" rx="10" fill="#0e121a"/>
+                  <rect x="28" y="108" width="260" height="240" rx="12" fill="#0e121a"/>
+                  <rect x="308" y="108" width="120" height="112" rx="12" fill="#0e121a"/>
+                  <rect x="452" y="108" width="120" height="112" rx="12" fill="#0e121a"/>
+                  <rect x="308" y="236" width="264" height="112" rx="12" fill="#0e121a"/>
+                </svg>
+              </div>
+              <div class="card-body">
+                <h3>Analytics Dashboard</h3>
+                <p>Components and theming</p>
+              </div>
+            </button>
+          </article>
+
+          <article class="card" data-project='{"title":"Mobile App UI","subtitle":"Design system starter","body":"I drafted a compact mobile-first system with buttons, inputs, and cards. Clear spacing and sizes keep the interface readable.","tags":["Design System","Mobile","Accessibility"]}'>
+            <button class="card-link" type="button" aria-label="Open details for Mobile App UI">
+              <div class="thumb svg-thumb" aria-hidden="true">
+                <svg viewBox="0 0 600 400" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Abstract mobile UI thumbnail">
+                  <rect width="600" height="400" fill="#151923"/>
+                  <rect x="210" y="40" width="180" height="320" rx="24" fill="#0e121a"/>
+                  <rect x="228" y="80" width="144" height="24" rx="8" fill="#1a2230"/>
+                  <rect x="228" y="120" width="144" height="60" rx="12" fill="#1a2230"/>
+                  <rect x="228" y="194" width="144" height="60" rx="12" fill="#1a2230"/>
+                  <rect x="228" y="268" width="144" height="60" rx="12" fill="#1a2230"/>
+                </svg>
+              </div>
+              <div class="card-body">
+                <h3>Mobile App UI</h3>
+                <p>Design system starter</p>
+              </div>
+            </button>
+          </article>
+
+          <article class="card" data-project='{"title":"Brand Microsite","subtitle":"One‑pager with anchors","body":"I created a one‑pager with smooth anchor scrolling and a sticky header. Clear sections guide the reader through the story.","tags":["Brand","One‑pager","Scrolling"]}'>
+            <button class="card-link" type="button" aria-label="Open details for Brand Microsite">
+              <div class="thumb svg-thumb" aria-hidden="true">
+                <svg viewBox="0 0 600 400" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Abstract microsite thumbnail">
+                  <defs><linearGradient id="g3" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#7c5cff"/><stop offset="1" stop-color="#19c1c4"/></linearGradient></defs>
+                  <rect width="600" height="400" fill="#151923"/>
+                  <rect x="28" y="28" width="544" height="90" rx="10" fill="url(#g3)"/>
+                  <rect x="28" y="132" width="544" height="70" rx="12" fill="#0e121a"/>
+                  <rect x="28" y="214" width="544" height="70" rx="12" fill="#0e121a"/>
+                  <rect x="28" y="296" width="544" height="70" rx="12" fill="#0e121a"/>
+                </svg>
+              </div>
+              <div class="card-body">
+                <h3>Brand Microsite</h3>
+                <p>One‑pager with anchors</p>
+              </div>
+            </button>
+          </article>
+
+          <article class="card" data-project='{"title":"Blog Theme","subtitle":"Clean reading experience","body":"I set strong typography, roomy line lengths, and easy navigation. Readers stay longer and bounce less.","tags":["Typography","Content","UX"]}'>
+            <button class="card-link" type="button" aria-label="Open details for Blog Theme">
+              <div class="thumb svg-thumb" aria-hidden="true">
+                <svg viewBox="0 0 600 400" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Abstract blog thumbnail">
+                  <rect width="600" height="400" fill="#151923"/>
+                  <rect x="28" y="28" width="544" height="60" rx="10" fill="#0e121a"/>
+                  <rect x="28" y="108" width="544" height="28" rx="6" fill="#1a2230"/>
+                  <rect x="28" y="144" width="400" height="20" rx="6" fill="#1a2230"/>
+                  <rect x="28" y="174" width="520" height="20" rx="6" fill="#1a2230"/>
+                  <rect x="28" y="204" width="520" height="20" rx="6" fill="#1a2230"/>
+                  <rect x="28" y="234" width="480" height="20" rx="6" fill="#1a2230"/>
+                </svg>
+              </div>
+              <div class="card-body">
+                <h3>Blog Theme</h3>
+                <p>Clean reading experience</p>
+              </div>
+            </button>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="section container" aria-labelledby="contact-title">
+        <h2 id="contact-title">Contact</h2>
+        <form class="contact-form" action="#" method="post" novalidate>
+          <div class="form-row two-col">
+            <div class="field">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" autocomplete="email" required>
+            </div>
+          </div>
+          <div class="form-row">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+          </div>
+          <button class="btn" type="submit">Send</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer container" role="contentinfo">
+      <small>© <span id="year"></span> Alex Styles. All rights reserved.</small>
+    </footer>
+
+    <!-- Modal -->
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-describedby="modal-desc" hidden>
+      <div class="modal-backdrop" data-close></div>
+      <div class="modal-dialog" role="document">
+        <button class="modal-close" type="button" aria-label="Close" data-close>&times;</button>
+        <header class="modal-header">
+          <h3 id="modal-title">Title</h3>
+          <p class="modal-sub" id="modal-sub">Subtitle</p>
+        </header>
+        <div class="modal-body">
+          <p id="modal-desc">Details</p>
+          <ul class="tag-list" id="modal-tags" aria-label="Project tags"></ul>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      // Footer year
+      document.getElementById('year').textContent = new Date().getFullYear();
+
+      // Mobile nav toggle
+      const toggle = document.querySelector('.nav-toggle');
+      const nav = document.getElementById('primary-nav');
+      toggle.addEventListener('click', () => {
+        const expanded = toggle.getAttribute('aria-expanded') === 'true';
+        toggle.setAttribute('aria-expanded', String(!expanded));
+        nav.classList.toggle('open');
+        document.body.classList.toggle('nav-open');
+      });
+
+      // Tooltip: pure CSS uses [data-tooltip] with ::after (defined in CSS)
+
+      // Modal logic
+      const modal = document.querySelector('.modal');
+      const modalTitle = document.getElementById('modal-title');
+      const modalSub = document.getElementById('modal-sub');
+      const modalDesc = document.getElementById('modal-desc');
+      const modalTags = document.getElementById('modal-tags');
+      let lastFocused;
+
+      function openModal(data){
+        lastFocused = document.activeElement;
+        modalTitle.textContent = data.title;
+        modalSub.textContent = data.subtitle;
+        modalDesc.textContent = data.body;
+        modalTags.innerHTML = '';
+        (data.tags || []).forEach(t => {
+          const li = document.createElement('li');
+          li.textContent = t;
+          modalTags.appendChild(li);
+        });
+        modal.hidden = false;
+        document.body.classList.add('modal-open');
+        modal.querySelector('.modal-close').focus();
+        document.addEventListener('keydown', handleEsc);
+      }
+
+      function closeModal(){
+        modal.hidden = true;
+        document.body.classList.remove('modal-open');
+        document.removeEventListener('keydown', handleEsc);
+        if(lastFocused) lastFocused.focus();
+      }
+
+      function handleEsc(e){
+        if(e.key === 'Escape'){ closeModal(); }
+      }
+
+      document.addEventListener('click', (e)=>{
+        if(e.target.matches('[data-close]')){
+          closeModal();
+        }
+        if(e.target.closest('.card-link')){
+          const card = e.target.closest('.card');
+          if(card && card.dataset.project){
+            const data = JSON.parse(card.dataset.project);
+            openModal(data);
+          }
+        }
+      });
+
+      // Trap focus inside modal when open (simple loop)
+      modal.addEventListener('keydown', (e) => {
+        if(e.key !== 'Tab') return;
+        const focusables = modal.querySelectorAll('button,[href],input,select,textarea,[tabindex]:not([tabindex="-1"])');
+        const first = focusables[0];
+        const last = focusables[focusables.length - 1];
+        if(e.shiftKey && document.activeElement === first){ e.preventDefault(); last.focus(); }
+        else if(!e.shiftKey && document.activeElement === last){ e.preventDefault(); first.focus(); }
+      });
+    </script>
+  </body>
+</html>
